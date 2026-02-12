@@ -1,5 +1,0 @@
-username = rajashishraj14_db_user
-
-password = T1WqbYs36OPLyncf
-
-url = mongodb+srv://rajashishraj14_db_user:T1WqbYs36OPLyncf@cluster0.yulyyzt.mongodb.net/
