@@ -7,6 +7,7 @@ const cookieParser =  require("cookie-parser");
 
 const authRouter =  require('./routes/auth.routes');
 const accountRouter = require('./routes/account.routes');
+const transactionRoutes =  require("./routes/transaction.routes")
 
 const app = express();
 
@@ -20,6 +21,7 @@ app.use(cookieParser());
 
 app.use("/api/v1/auth", authRouter);
 app.use("/api/v1/accounts", accountRouter);
+app.use("/api/v1/transactions", transactionRoutes );
 
 
 module.exports = app;
